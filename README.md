@@ -1,63 +1,89 @@
-# Student Productivity Suite 🚀
+# 🎓 Student Productivity Suite
 
-A modern, all-in-one productivity dashboard designed for students and developers. Built with Python and CustomTkinter, featuring a Windows 11-style Fluent Design.
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-![App Screenshot](https://via.placeholder.com/800x500?text=Student+Productivity+Suite+Preview) 
-*(You can replace this link with an actual screenshot of your app)*
+**The ultimate all-in-one desktop dashboard designed to supercharge your study sessions and coding workflow.** 
 
-## ✨ Features
+Built with **Python** and **CustomTkinter**, this app brings a modern, Windows 11-style Fluent Design to your productivity tools. Say goodbye to scattered apps—manage your tasks, notes, DSA progress, and focus sessions all in one beautiful interface.
 
-### 📊 Dashboard
-- **Daily Overview**: Get a quick summary of your pending tasks, focus time, and DSA progress.
-- **High Priority Preview**: Instantly see what needs your immediate attention.
-- **Daily Inspiration**: A new motivational quote every time you launch the app.
+---
 
-### ✅ Smart Tasks
-- **Priority Levels**: Organize tasks by High, Medium, or Low priority.
-- **Visual Indicators**: Color-coded borders (Red/Orange/Green) for instant priority recognition.
-- **Auto-Sorting**: High priority and incomplete tasks always stay on top.
+## ✨ Key Features
 
-### 📒 Multi-Note System
-- **Unlimited Notes**: Create and manage as many notes as you need.
-- **Sidebar Navigation**: Easily switch between notes.
-- **Auto-Save**: Never lose your thoughts; notes save automatically as you type.
+### 📊 **Smart Dashboard**
+- **Daily Overview**: Get a morning/evening greeting and a snapshot of your day.
+- **At-a-Glance Stats**: Instantly see pending tasks, focus minutes, and problems solved.
+- **Priority Focus**: Automatically highlights high-priority tasks that need immediate attention.
 
-### 🧩 NeetCode 250 DSA Tracker
-- **Progress Tracking**: Track your journey through the NeetCode 250 roadmap.
-- **Topic-wise Breakdown**: Problems organized by categories (Arrays, Stack, Binary Search, etc.).
-- **Direct Links**: One-click "Solve ↗" button takes you directly to the LeetCode problem.
+### ✅ **Intelligent Task Manager**
+- **Priority Levels**: Tag tasks as **High**, **Medium**, or **Low**.
+- **Visual Coding**: Tasks are color-coded (Red/Orange/Green) for faster recognition.
+- **Auto-Sorting**: The list automatically keeps your most important work at the top.
 
-### ⏱️ Focus Timer (Pomodoro)
-- **Focus Modes**: Standard 25m Focus, Short Break (5m), and Long Break (15m).
-- **Session Logging**: Tracks your total focus time for the day.
-- **Distraction Free**: Clean, large timer display to keep you in the zone.
+### 🧩 **NeetCode 250 DSA Tracker**
+- **Built-in Roadmap**: Comes pre-loaded with the NeetCode 250 problem set.
+- **Topic Organization**: Problems categorized by Arrays, Stack, Binary Search, etc.
+- **One-Click Solve**: Click `Solve ↗` to open the problem directly in LeetCode.
+- **Progress Bars**: Visual progress tracking for each topic and overall completion.
+
+### ⏱️ **Focus Timer (Pomodoro)**
+- **Flexible Modes**: Choose between **Focus (25m)**, **Short Break (5m)**, or **Long Break (15m)**.
+- **Session Logging**: Automatically records your focus minutes to the database.
+- **Distraction-Free UI**: A large, clean timer helps you stay in the zone.
+
+### 📒 **Modern Notes**
+- **Multi-Note System**: Create unlimited notes with a sidebar navigation.
+- **Auto-Save**: Type freely—everything is saved instantly to the local SQLite database.
+- **Clean Editor**: A distraction-free writing environment for quick thoughts or study notes.
+
+---
 
 ## 🛠️ Tech Stack
-- **Language**: Python 3.10+
+
+- **Core**: Python 3.x
 - **GUI Framework**: [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) (Modern UI wrapper for Tkinter)
-- **Database**: SQLite (Local storage for tasks, notes, and progress)
-- **Icons & Design**: Segoe UI Variable fonts, Fluent Design color palette.
+- **Database**: SQLite3 (Zero-config, local storage)
+- **Design**: Fluent Design principles, Segoe UI Variable fonts.
 
-## 🚀 Installation & Setup
+---
 
-1.  **Clone the Repository**
+## 🚀 Getting Started
+
+### Prerequisites
+- Python 3.10 or higher installed.
+
+### Installation
+
+1.  **Clone the repository**
     ```bash
-    git clone https://github.com/your-username/student-productivity-suite.git
+    git clone https://github.com/YOUR_USERNAME/student-productivity-suite.git
     cd student-productivity-suite
     ```
 
-2.  **Install Dependencies**
+2.  **Install dependencies**
     ```bash
     pip install -r requirements.txt
     ```
 
-3.  **Run the App**
+3.  **Run the application**
     ```bash
     python productivity_suite.py
     ```
 
+---
+
+## 📸 Screenshots
+
+*(Add your screenshots here after uploading the repo)*
+
+---
+
 ## 🤝 Contributing
-Contributions are welcome! Feel free to open an issue or submit a pull request.
+
+Contributions are welcome! If you have ideas for new features (like GitHub contributions graph, exam countdown, etc.), feel free to fork the repo and submit a Pull Request.
 
 ## 📄 License
-This project is open-source and available under the MIT License.
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
